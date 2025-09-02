@@ -62,11 +62,12 @@ class MainActivity : AppCompatActivity() {
         guessed.setOnClickListener {
             if(!won){
                 guessings.setText("Adivine, tu numero es el "+num)
-                guessed.setText("Volver a jugar")
+                guessed.setText("Play again")
                 won = true
             } else{
                 generate.visibility = View.VISIBLE
                 guessings.setText("Tap on generate to start")
+                guessed.setText("Guessed")
                 guessed.visibility = View.GONE
                 resetValues()
             }
