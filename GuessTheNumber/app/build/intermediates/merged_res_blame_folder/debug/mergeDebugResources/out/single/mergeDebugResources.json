@@ -1,0 +1,98 @@
+[
+    {
+        "merged": "elizalde.chris.guessthenumber.app-debug-31:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "elizalde.chris.guessthenumber.app-main-33:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "elizalde.chris.guessthenumber.app-debug-31:/drawable-xhdpi_ic_eyeball.png.flat",
+        "source": "elizalde.chris.guessthenumber.app-main-33:/drawable-xhdpi/ic_eyeball.png"
+    },
+    {
+        "merged": "elizalde.chris.guessthenumber.app-debug-31:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "elizalde.chris.guessthenumber.app-main-33:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "elizalde.chris.guessthenumber.app-debug-31:/drawable_pattern.png.flat",
+        "source": "elizalde.chris.guessthenumber.app-main-33:/drawable/pattern.png"
+    },
+    {
+        "merged": "elizalde.chris.guessthenumber.app-debug-31:/layout_activity_main.xml.flat",
+        "source": "elizalde.chris.guessthenumber.app-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "elizalde.chris.guessthenumber.app-debug-31:/drawable-anydpi-v24_ic_launcher_foreground.xml.flat",
+        "source": "elizalde.chris.guessthenumber.app-pngs-27:/drawable-anydpi-v24/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "elizalde.chris.guessthenumber.app-debug-31:/drawable-xxxhdpi_ic_eyeball.png.flat",
+        "source": "elizalde.chris.guessthenumber.app-main-33:/drawable-xxxhdpi/ic_eyeball.png"
+    },
+    {
+        "merged": "elizalde.chris.guessthenumber.app-debug-31:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "elizalde.chris.guessthenumber.app-main-33:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "elizalde.chris.guessthenumber.app-debug-31:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "elizalde.chris.guessthenumber.app-main-33:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "elizalde.chris.guessthenumber.app-debug-31:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "elizalde.chris.guessthenumber.app-main-33:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "elizalde.chris.guessthenumber.app-debug-31:/drawable-xxhdpi_ic_eyeball.png.flat",
+        "source": "elizalde.chris.guessthenumber.app-main-33:/drawable-xxhdpi/ic_eyeball.png"
+    },
+    {
+        "merged": "elizalde.chris.guessthenumber.app-debug-31:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "elizalde.chris.guessthenumber.app-main-33:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "elizalde.chris.guessthenumber.app-debug-31:/drawable_background_pattern.xml.flat",
+        "source": "elizalde.chris.guessthenumber.app-main-33:/drawable/background_pattern.xml"
+    },
+    {
+        "merged": "elizalde.chris.guessthenumber.app-debug-31:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "elizalde.chris.guessthenumber.app-main-33:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "elizalde.chris.guessthenumber.app-debug-31:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "elizalde.chris.guessthenumber.app-main-33:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "elizalde.chris.guessthenumber.app-debug-31:/drawable_ic_launcher_background.xml.flat",
+        "source": "elizalde.chris.guessthenumber.app-main-33:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "elizalde.chris.guessthenumber.app-debug-31:/xml_backup_rules.xml.flat",
+        "source": "elizalde.chris.guessthenumber.app-main-33:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "elizalde.chris.guessthenumber.app-debug-31:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "elizalde.chris.guessthenumber.app-main-33:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "elizalde.chris.guessthenumber.app-debug-31:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "elizalde.chris.guessthenumber.app-main-33:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "elizalde.chris.guessthenumber.app-debug-31:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "elizalde.chris.guessthenumber.app-main-33:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "elizalde.chris.guessthenumber.app-debug-31:/drawable-mdpi_ic_eyeball.png.flat",
+        "source": "elizalde.chris.guessthenumber.app-main-33:/drawable-mdpi/ic_eyeball.png"
+    },
+    {
+        "merged": "elizalde.chris.guessthenumber.app-debug-31:/xml_data_extraction_rules.xml.flat",
+        "source": "elizalde.chris.guessthenumber.app-main-33:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "elizalde.chris.guessthenumber.app-debug-31:/drawable-hdpi_ic_eyeball.png.flat",
+        "source": "elizalde.chris.guessthenumber.app-main-33:/drawable-hdpi/ic_eyeball.png"
+    },
+    {
+        "merged": "elizalde.chris.guessthenumber.app-debug-31:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "elizalde.chris.guessthenumber.app-main-33:/mipmap-mdpi/ic_launcher.webp"
+    }
+]
